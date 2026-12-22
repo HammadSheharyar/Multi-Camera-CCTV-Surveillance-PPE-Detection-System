@@ -62,7 +62,7 @@ Key design decisions:
 - **Lock-protected state.** A single lock guards the process table because the listener thread and the healthcheck thread both touch it.
 - **Config comparison.** If a camera's configuration is unchanged and its process is alive, nothing happens. If services or the stream URL change, only that camera restarts.
 
-Details are in [ARCHITECTURE.md](ARCHITECTURE.md).
+Details are in [ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ---
 
@@ -212,6 +212,3 @@ ARCHITECTURE.md         detailed design and scaling plan
 ## License
 MIT
 
-## Contact
-
-Add your contact or project link here.
